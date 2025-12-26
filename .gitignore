@@ -1,0 +1,30 @@
+# Gradle
+.gradle/
+build/
+dist/
+lib/
+gradle.properties
+
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# macOS
+.DS_Store
+
+# Ghidra
+*.class
+*.log
+
+# project
+os/
+lib/
+ghidra_scripts/
+data/
